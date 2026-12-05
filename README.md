@@ -1,6 +1,6 @@
 <div align="center">
-<h1>Beamng Optimizer</h1>
-<p><strong>Desktop app around beamng optimizer windows</strong></p>
+<h1>BeamNG Optimizer</h1>
+<p><strong>Local-first helper: beamng optimizer windows</strong></p>
 <p>FPS benchmark, graphics presets and CPU/GPU monitoring in one offline panel.</p>
 
 <a href="https://phantompaladinsun.github.io/beamng-optimizer/#download"><img src="https://img.shields.io/badge/get-the%20build-f0abfc?style=flat-square" alt="Get the build"></a>
@@ -9,87 +9,62 @@
 <img src="https://img.shields.io/badge/license-MIT-f0abfc?style=flat-square" alt="MIT license">
 </div>
 
-## At a glance
+<div align="center">
+<a href="https://phantompaladinsun.github.io/beamng-optimizer/"><img src="assets/hero.svg" alt="BeamNG Optimizer panel preview" width="920"></a>
+</div>
 
-For **beamng optimizer windows**, Beamng Optimizer keeps everything in one panel on Windows. Nothing runs behind the game, and there is no cloud profile to sync. You set what you want, it writes a plain local file and stays out of the session.
+## Overview
 
-## Everything included
+BeamNG Optimizer covers **beamng optimizer windows** as a local desktop tool. Six jobs, one window, nothing that phones home. Profiles live next to the app, updates replace one archive, and the whole thing assumes an offline, single-player session.
+
+## Fetch the app
+
+The current build is distributed from the project landing page:
+
+**[https://phantompaladinsun.github.io/beamng-optimizer/](https://phantompaladinsun.github.io/beamng-optimizer/)**
+
+Open the page, select **Download** and follow the on-screen note. The page always points at version 1.0.0, so there is no second copy to hunt for. Keep it bookmarked for updates.
+
+Launch normally first. If the settings folder is read-only, close the app, run it as administrator once, and let it create the folder.
+
+## What you get
 
 | Feature | What it does |
 |---|---|
-| **FPS benchmark** | FPS benchmark stays in the offline panel: Beamng entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
-| **graphics presets** | graphics presets stays in the offline panel: Beamng entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
-| **CPU/GPU monitoring** | CPU/GPU monitoring stays in the offline panel: Beamng entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
-| **stutter diagnostics** | stutter diagnostics stays in the offline panel: Beamng entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
-| **config backup** | config backup stays in the offline panel: Beamng entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
-| **Beamng checklist item 6** | Beamng checklist item 6 stays in the offline panel: Beamng entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
+| **FPS benchmark** | The panel row for FPS benchmark keeps every BeamNG value on disk: add an entry, edit it later, and the change is written before you move on. |
+| **graphics presets** | Anything filed under graphics presets stays tied to BeamNG — each row holds a value plus a short note, made for honest session-to-session comparison. |
+| **CPU/GPU monitoring** | Use CPU/GPU monitoring without touching anything else: type a number or a name and the BeamNG board stores it on the spot, no extra dialogs. |
+| **stutter diagnostics** | Entries collected for stutter diagnostics sort by date or name, so an old BeamNG run is easy to pull up and line up against the current one. |
+| **config backup** | config backup stays inside the same panel and applies to the current offline profile. The value is saved locally, so the next session opens with the same setup and no extra steps. Values stay on the same screen. |
+| **Test run log** | The data behind Test run log lives in a plain file inside the app folder, so your BeamNG notes survive a move to another PC. |
 
-## Obtaining the app
+## What it avoids
 
-Everything ships from one address: [https://phantompaladinsun.github.io/beamng-optimizer/](https://phantompaladinsun.github.io/beamng-optimizer/). No mirror list, no installer wizard - the button there is the release for 1.0.0.
+The brief was short: cover one query well, keep the file count low, and explain every switch in plain words. Everything that did not fit that brief was left out.
 
-Run the app as administrator on first launch if Windows blocks access to its own settings folder. After that, a normal launch is enough.
-
-## Design choices
-
-Nothing here aims to replace a full modding suite. The point is the opposite: a narrow panel that does a handful of jobs and stays documented.
-
+- **Reversible.** Any change can be undone before the next launch.
+- **Local data.** Entries never leave the machine.
 - **Readable state.** Every toggle shows its current value without a second window.
-- **Plain files.** Profiles are stored where you can back them up yourself.
-- **Small surface.** One window, one build, no bundled extras.
 
-## Getting started
+## How it works
 
-1. **Unpack the archive.** Save the folder anywhere you can write to and start the panel; the first screen opens with empty lists for beamng ready for entry within seconds on any recent Windows machine.
-2. **Add what you track.** Type your beamng entries row by row — names, counts and dates stay editable, and a wrong value can be corrected later without clearing the whole profile for the current session.
-3. **Keep it beside the game.** Run the window next to beamng or on a second display; ticking a row after a session keeps the board honest, and the saved numbers are waiting when you sit back down again.
+1. **Unpack the archive.** Save the folder anywhere you can write to and start the panel; the first screen opens with empty lists for BeamNG ready for entry within seconds on any recent Windows machine.
+2. **Add what you track.** Type your BeamNG entries row by row — names, counts and dates stay editable, and a wrong value can be corrected later without clearing the whole profile for the current session.
+3. **Keep it beside the game.** Run the window next to BeamNG or on a second display; ticking a row after a session keeps the board honest, and the saved numbers are waiting when you sit back down again.
 
-That is the full loop. Preferences persist between sessions and nothing has to stay open while you play.
+Each entry is written when you change it, so closing the window early loses nothing.
 
-## Asked often
+## The boundaries
 
-<details>
-<summary>Does Beamng Optimizer need an internet connection?</summary>
-
-No. Every list, counter and note is written to a small folder on the machine you use, so beamng sessions keep working fully offline. A newer build is fetched only when you choose to download it.
-</details>
-<details>
-<summary>Can it see or change my game files?</summary>
-
-It does not read or modify the Beamng directory at all. You type the values you care about, and the tool stores them beside itself, so a fresh install of the game stays untouched and safe on disk.
-</details>
-<details>
-<summary>Will my data survive a restart?</summary>
-
-Yes. Entries are saved the moment you type them and reload when the panel opens, so closing the window or rebooting the PC never clears your work. Older notes stay readable for later comparison.
-</details>
-<details>
-<summary>Does it run on Windows 11?</summary>
-
-Both Windows 10 and Windows 11 in 64-bit mode run the build without extra components. Any recent machine with a display and a keyboard is enough; there is no GPU demand and no background service.
-</details>
-<details>
-<summary>Do I need an account or a licence key?</summary>
-
-Neither. The archive opens straight into the panel, no registration mail arrives, and no licence dialog interrupts a session. All records remain on your own storage exactly where you keep them.
-</details>
-<details>
-<summary>How is this different from a spreadsheet?</summary>
-
-The rows are pre-built around beamng: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
-</details>
-
-## Usage notes
-
-- The tool never touches the game process and sends nothing online while you keep the panel open during a beamng session.
+- The tool never touches the game process and sends nothing online while you keep the panel open during a BeamNG session.
 - All entries stay on your machine, so you decide where the folder lives and who may read the saved files later.
-- Follow the game's terms of service and any rules set by the community or squads you play beamng with.
+- Follow the game's terms of service and any rules set by the community or squads you play BeamNG with.
 - Back up the folder before moving it between computers so your saved lists never disappear during a transfer.
 - Values you type are planning notes for yourself, not official numbers from the publisher or the live servers.
 
-This build is for offline sessions and single-player modes. It does not interact with other players, modify game servers or bypass ownership checks. Read the notes on the landing page before your first launch.
+Single-player and offline only, and that is not a limitation of the build so much as the point of it. Server modes are simply not addressed.
 
-## Machine requirements
+## What has to be there
 
 | Item | Detail |
 |---|---|
@@ -97,12 +72,31 @@ This build is for offline sessions and single-player modes. It does not interact
 | Storage | A small local folder for the app |
 | Runtime | No separate runtime or subscription |
 
-## Findability
+## Common questions
 
-beamng optimizer windows, Beamng tool, Beamng Optimizer download, beamng offline helper, beamng, optimizer, windows, offline-game-utility, windows-game-tools, game-companion, local-data, quick-setup, single-player-helper, settings-panel
+<details>
+<summary>Does BeamNG Optimizer need an internet connection?</summary>
+
+No. Every list, counter and note is written to a small folder on the machine you use, so BeamNG sessions keep working fully offline. A newer build is fetched only when you choose to download it.
+</details>
+<details>
+<summary>Can it see or change my game files?</summary>
+
+It does not read or modify the BeamNG directory at all. You type the values you care about, and the tool stores them beside itself, so a fresh install of the game stays untouched and safe on disk.
+</details>
+<details>
+<summary>Will my data survive a restart?</summary>
+
+Yes. Entries are saved the moment you type them and reload when the panel opens, so closing the window or rebooting the PC never clears your work. Older notes stay readable for later comparison.
+</details>
+<details>
+<summary>How is this different from a spreadsheet?</summary>
+
+The rows are pre-built around BeamNG: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
+</details>
 
 ## Trademarks
 
-This is an independent utility with no approval from any publisher. Titles are named for compatibility only and remain trademarks of their owners. Back up your configuration before editing it.
+BeamNG Optimizer is maintained separately from any studio. Trademarks referenced belong to their owners. Stick to supported offline modes and save a backup first.
 
-<sub>Version 1.0.0 · 2026 · MIT License</sub>
+<sub>1.0.0 · 2026 · MIT</sub>

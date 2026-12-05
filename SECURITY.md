@@ -1,6 +1,6 @@
 # Security
 
-Beamng Optimizer is a local, offline utility. It does not collect analytics and does not
+BeamNG Optimizer is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
